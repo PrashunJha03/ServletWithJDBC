@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form </title>
+</head>
+<body>
+
+	<form action = "registration" method ="post">
+	
+		Student Name :
+		<input type = "text" name = "name">
+		<br><br> 
+		
+		Student Email :
+		<input type = "email" name = "email">
+		<br><br> 
+	
+		Student Course :
+		<select name="course" required>
+            <option value="">Select Course</option>
+            <option value="PGCP-AC">PGCP-AC</option>
+            <option value="PGCP-BDA">PGCP-BDA</option>
+            <option value="PGCP-AI">PGCP-AI</option>
+            <option value="PGCP-DITISS">PGCP-DITISS</option>
+        </select>
+       	<br><br> 
+	
+		Student Contact :
+		<input type = "tel" name = "mobile">
+		<br><br> 
+	
+		<input type = "submit" Value = "Register">
+		<input type = "reset" value = "Clear">
+	</form>
+
+</body>
+</html>
