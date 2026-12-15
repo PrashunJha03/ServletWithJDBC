@@ -7,7 +7,7 @@ public class Student {
 	private String course;
 	private String mobile;
 	
-	
+	//Constructor
 	
 	public Student(String name, String email, String course, String mobile) {
 		
@@ -17,7 +17,7 @@ public class Student {
 		this.mobile = mobile;
 	}
 	
-	
+	//Gettter and Setter
 	
 	public String getName() {
 		return name;
