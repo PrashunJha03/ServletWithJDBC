@@ -54,7 +54,6 @@ public class RegisterServlet extends HttpServlet {
                     "Unable to register Student"
                 );
             }
-
         } 
         catch (SQLException e) {
             throw new ServletException(e);
