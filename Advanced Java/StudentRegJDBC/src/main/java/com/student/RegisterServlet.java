@@ -60,6 +60,7 @@ public class RegisterServlet extends HttpServlet {
         }
     }
 
+    
     @Override
     protected void doGet(HttpServletRequest req,
                          HttpServletResponse resp)
